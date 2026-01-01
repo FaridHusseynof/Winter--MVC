@@ -1,0 +1,321 @@
+* {
+  font-family: "Roboto", sans-serif;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .containerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  height: 100%;
+}
+header .containerHeader .hamburger {
+  display: none;
+}
+header .containerHeader nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 33%;
+  height: 100%;
+}
+header .containerHeader nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+header .containerHeader nav ul li a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 12px;
+}
+header .containerHeader .iconsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 6%;
+}
+header .containerHeader .iconsHeader a {
+  color: #000000;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: 100;
+}
+
+#hero {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(/assets/images/imgi_20_banner_img.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#hero .containerHero {
+  width: 80%;
+  height: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+#hero .containerHero .textsHero {
+  width: 55%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+#hero .containerHero h5 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  letter-spacing: 2;
+}
+#hero .containerHero h1 {
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 90px;
+  color: #000000;
+  text-transform: capitalize;
+}
+#hero .containerHero button {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 23px;
+  color: #fff;
+  background-color: #2f7dfc;
+  border: 1px solid #2f7dfc;
+  padding: 20px 60px;
+  transition: 300ms;
+}
+#hero .containerHero button:hover {
+  color: #2f7dfc;
+  cursor: pointer;
+  background-color: #fff;
+  border: 1px solid #fff;
+}
+
+#shopForMale {
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #F4F4F4;
+}
+#shopForMale .containerSFM {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+}
+#shopForMale .containerSFM .cardSFM {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32%;
+  height: 90%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#shopForMale .containerSFM .cardSFM button {
+  background-color: #fff;
+  color: #000000;
+  border: 1px solid #fff;
+  padding: 20px 40px;
+}
+#shopForMale .containerSFM .cardSFM button:hover {
+  background-color: #fff;
+  color: #000000;
+  border: 1px solid #fff;
+}
+#shopForMale .containerSFM .SFM1 {
+  background-image: url(/assets/images/imgi_2_feature_1.png);
+}
+#shopForMale .containerSFM .SFM2 {
+  background-image: url(/assets/images/imgi_3_feature_2.png);
+}
+#shopForMale .containerSFM .SFM3 {
+  background-image: url(/assets/images/imgi_4_feature_3.png);
+}
+
+#newArrival {
+  width: 100%;
+  height: 200vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #F4F4F4;
+}
+#newArrival .containerNA {
+  width: 90%;
+  height: 90%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  justify-items: center;
+}
+#newArrival .containerNA .cardNA {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 95%;
+  width: 95%;
+  text-align: center;
+}
+#newArrival .containerNA .cardNA img {
+  width: 100%;
+  height: 70%;
+}
+#newArrival .containerNA .cardNA span {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+  color: #000000;
+}
+#newArrival .containerNA .cardNA a {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 26px;
+  color: #000000;
+  text-decoration: none;
+}
+#newArrival .containerNA .cardNA .stars {
+  color: #FFE400;
+}
+#newArrival .containerNA .cardNA .price {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 40px;
+}
+
+#info {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#info .containerInfo {
+  width: 80%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  justify-items: center;
+}
+#info .containerInfo .cardInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 95%;
+  height: 30%;
+}
+#info .containerInfo .cardInfo h4 {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  color: #000000;
+}
+#info .containerInfo .cardInfo p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 30px;
+  color: #606060;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  height: 70px;
+  background-color: black;
+}
+footer p {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  header .containerHeader .hamburger {
+    display: block;
+    color: black;
+    font-size: 20px;
+  }
+  header .containerHeader nav {
+    display: none;
+  }
+  header .containerHeader .iconsHeader {
+    width: 20%;
+  }
+  #hero .containerHero {
+    width: 95%;
+    height: 35%;
+  }
+  #hero .containerHero .textsHero {
+    width: 90%;
+  }
+  #hero .containerHero .textsHero h5 {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+  }
+  #hero .containerHero .textsHero h1 {
+    font-size: 35px;
+    line-height: 46px;
+  }
+  #shopForMale {
+    height: 220vh;
+  }
+  #shopForMale .containerSFM {
+    flex-wrap: wrap;
+  }
+  #shopForMale .containerSFM .cardSFM {
+    width: 100%;
+    height: 30%;
+  }
+  #newArrival {
+    height: 570vh;
+  }
+  #newArrival .containerNA {
+    width: 100%;
+    grid-template-columns: 1fr;
+    height: 100%;
+  }
+  #info {
+    height: 110vh;
+  }
+  #info .containerInfo {
+    width: 95%;
+    grid-template-columns: 1fr;
+  }
+  #info .containerInfo .cardInfo {
+    height: 40%;
+  }
+}

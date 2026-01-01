@@ -1,0 +1,79 @@
+@media screen and (min-width:300px) and (max-width:576px) {
+
+    header {
+        .containerHeader {
+            .hamburger {
+                display: block;
+                color: black;
+                font-size: 20px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .iconsHeader {
+                width: 20%;
+            }
+        }
+    }
+
+    #hero {
+        .containerHero {
+            width: 95%;
+            height: 35%;
+
+            .textsHero {
+                width: 90%;
+
+                h5 {
+                    font-weight: 400;
+                    font-size: 18px;
+                    line-height: 22px;
+                }
+
+                h1 {
+                    font-size: 35px;
+                    line-height: 46px;
+                }
+            }
+        }
+    }
+
+    #shopForMale {
+        height: 220vh;
+
+        .containerSFM {
+            flex-wrap: wrap;
+
+            .cardSFM {
+                width: 100%;
+                height: 30%;
+            }
+        }
+    }
+
+    #newArrival {
+        height: 570vh;
+
+        .containerNA {
+            width: 100%;
+            grid-template-columns: 1fr;
+            height: 100%;
+        }
+    }
+
+    #info {
+        height: 110vh;
+
+        .containerInfo {
+            width: 95%;
+            grid-template-columns: 1fr;
+
+            .cardInfo {
+                height: 40%;
+            }
+        }
+    }
+
+}

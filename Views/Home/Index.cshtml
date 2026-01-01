@@ -1,0 +1,85 @@
+﻿@using Winter__MVC.ViewModel
+@model WinterViewModel;
+@{
+	Layout="_Layout";
+}
+`
+<main>
+    <section id="hero">
+        <div class="containerHero">
+            <div class="textsHero">
+                <h5>@Model.Summary.Title</h5>
+                <h1>@Model.Summary.Description</h1>
+                <button>Shop now</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="shopForMale">
+        <div class="containerSFM">
+
+            <div class="cardSFM SFM1">
+                <button>Shop For Male</button>
+            </div>
+
+            <div class="cardSFM SFM2">
+                <button>Shop For Male</button>
+            </div>
+
+            <div class="cardSFM SFM3">
+                <button>Shop For Male</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="newArrival">
+        <div class="containerNA">
+
+            @foreach(var item in Model.Products)
+            {
+                <div class="cardNA">
+                    <img src="~/assets/images/@item.productImages" alt="product">
+                    <span>@item.category</span>
+                    <a href="">@item.Title</a>
+                    <span class="stars">
+                        <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i>
+                    </span>
+                    <span class="price">$@item.Price</span>
+                </div> 
+            }
+          
+
+        </div>
+    </section>
+
+    <section id="info">
+        <div class="containerInfo">
+
+            <div class="cardInfo">
+                <img src="./assets/images/imgi_11_icon_1.png" alt="icon">
+                <h4>Free shipping</h4>
+                <p>Divided face for bearing the divide unto seed winged divided light Forth.</p>
+            </div>
+
+            <div class="cardInfo">
+                <img src="./assets/images/imgi_12_icon_2.png" alt="icon">
+                <h4>Free shipping</h4>
+                <p>Divided face for bearing the divide unto seed winged divided light Forth.</p>
+            </div>
+
+            <div class="cardInfo">
+                <img src="./assets/images/imgi_13_icon_3.png" alt="icon">
+                <h4>Free shipping</h4>
+                <p>Divided face for bearing the divide unto seed winged divided light Forth.</p>
+            </div>
+
+            <div class="cardInfo">
+                <img src="./assets/images/imgi_14_icon_4.png" alt="icon">
+                <h4>Free shipping</h4>
+                <p>Divided face for bearing the divide unto seed winged divided light Forth.</p>
+            </div>
+        </div>
+    </section>
+
+</main>

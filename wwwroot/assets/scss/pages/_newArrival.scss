@@ -1,0 +1,60 @@
+#newArrival {
+    width: 100%;
+    height: 200vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4F4F4;
+
+    .containerNA {
+        width: 90%;
+        height: 90%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+        justify-items: center;
+
+        .cardNA {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            height: 95%;
+            width: 95%;
+            text-align: center;
+
+            img {
+                width: 100%;
+                height: 70%;
+            }
+
+            span {
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 32px;
+                color: #000000;
+            }
+
+            a {
+                font-weight: 500;
+                font-size: 24px;
+                line-height: 26px;
+                color: #000000;
+                text-decoration: none;
+            }
+
+            .stars {
+                color: #FFE400;
+            }
+
+            .price {
+                font-weight: 500;
+                font-size: 24px;
+                line-height: 29px;
+                color: #000000;
+                margin-bottom: 40px;
+            }
+
+        }
+    }
+}
