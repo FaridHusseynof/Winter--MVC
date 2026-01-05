@@ -10,6 +10,9 @@ builder.Services.AddDbContext<WinterDbContext>(options =>
 var app = builder.Build();
 app.UseStaticFiles();
 app.MapControllerRoute(
+    name:"Areas",
+    pattern:"{area=exists}/{controller=Dashboard}/{action=Index}");
+app.MapControllerRoute(
     name: "default",
     pattern:"{controller=Home}/{action=Index}"
     );

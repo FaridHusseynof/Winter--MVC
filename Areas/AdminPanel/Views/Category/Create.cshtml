@@ -1,0 +1,19 @@
+﻿@model Category
+<div class="row">
+    <div class="col-md-6 grid-margin stretch-card">
+        <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Create Category Form</h4>
+                <form class="forms-sample" method="post">
+                    <div class="form-group">
+                        <label asp-for="Name">Category</label>
+                        <input asp-for="Name" class="form-control" placeholder="Category Name">
+                        <span asp-validation-for="Name"></span>
+                    </div>
+                    <button asp-controller="Category" asp-action="Create" class="btn btn-primary me-2">Submit</button>
+                    <button class="btn btn-light" asp-controller="Category" asp-action="Index">Cancel</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

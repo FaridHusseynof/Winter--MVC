@@ -1,9 +1,5 @@
-﻿@using Winter__MVC.ViewModel
-@model WinterViewModel;
-@{
-	Layout="_Layout";
-}
-`
+﻿@model WinterViewModel;
+
 <main>
     <section id="hero">
         <div class="containerHero">
@@ -39,8 +35,8 @@
             @foreach(var item in Model.Products)
             {
                 <div class="cardNA">
-                    <img src="~/assets/images/@item.productImages" alt="product">
-                    <span>@item.category</span>
+                    <img src="~/assets/images/@item.productImages.FirstOrDefault()?.ImageURL" alt="product">
+                    <span>@item.category.Name</span>
                     <a href="">@item.Title</a>
                     <span class="stars">
                         <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i>
